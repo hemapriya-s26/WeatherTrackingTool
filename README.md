@@ -1,5 +1,10 @@
 # Weather Tracking Tool
-
+## Internship Details
+   - **Intern ID:** CIS719
+   - **Full Name:** HEMAPRIYA S
+   - **Number of Weeks:** 4 Weeks
+   - **Project Name:** Weather Tracking Tool
+   
 ## Project Description
 The Weather Tracking Tool is a Java-based desktop application that allows users to check current weather information for different cities through a user-friendly graphical interface.
 
